@@ -126,7 +126,7 @@
   @media (max-width: 480px) and (orientation: portrait) {
     /* Leave room between the bright rim and the headline on short phones. */
     .home-page .hero { min-height: 100svh; padding-bottom: clamp(0px, calc(100svh - 98vw), 44svh); }
-    .home-page .planet { top: max(30vw, 16svh); }
+    .home-page .planet { top: max(26vw, calc(16svh - 4vw)); }
   }
 
   @media (max-width: 950px) and (max-height: 500px) and (orientation: landscape) and (pointer: coarse) {

@@ -96,7 +96,7 @@
     /* Keep the phone composition and taper the height to the desktop minimum at 760px. */
     .hero { height: min(150vw, calc(var(--desktop-min) + (760px - 100vw) * .4)); min-height: 0; padding-bottom: min(14vw, 64px); text-align: left; }
     .hero h1 { margin: 0; font-size: min(9.6vw, 2.6rem); }
-    .planet { width: 240vw; left: -25vw; top: min(30vw, 150px); --lo: -50; --hi: -6; --w: 20deg; }
+    .planet { width: 240vw; left: -25vw; top: min(30vw, calc(215px - 14.5vw)); --lo: -50; --hi: -6; --w: 20deg; }
     .help { padding: 56px 0 56px; }
     .page { padding: 64px 0 64px; }
     .projs { grid-template-columns: 1fr; gap: 56px; padding: 56px 0 64px; }
@@ -112,6 +112,11 @@
     }
     .home-page #research { padding-top: 32px; scroll-margin-top: 64px; }
     .home-page #research::before { content: none; }
+  }
+
+  @media (max-width: 480px) and (orientation: portrait) {
+    .home-page .hero { min-height: 100svh; padding-bottom: 20svh; }
+    .home-page .planet { top: max(30vw, 16svh); }
   }
 
   @media (max-width: 950px) and (max-height: 500px) and (orientation: landscape) and (pointer: coarse) {

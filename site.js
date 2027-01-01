@@ -1,5 +1,5 @@
 // Links used by every page. Set the real URLs here (contact: "mailto:you@example.com").
-const LINKS = { contact: "#", discord: "#", x: "https://x.com/arcatgt", linkedin: "#" };
+const LINKS = { contact: "#", discord: "https://discord.gg/n7b7kQJsgt", x: "https://x.com/arcatgt", linkedin: "#" };
 for (const [k, url] of Object.entries(LINKS)) {
   for (const a of document.querySelectorAll(`[data-${k}]`)) {
     a.href = url;

@@ -48,6 +48,13 @@
     background: conic-gradient(from calc(-1 * var(--w)), transparent, var(--flow) var(--w), transparent calc(2 * var(--w)));
     -webkit-mask-image: radial-gradient(closest-side, transparent 97.4%, #000 99.2%, transparent 100%); mask-image: radial-gradient(closest-side, transparent 97.4%, #000 99.2%, transparent 100%); }
   @keyframes breathe { 50% { opacity: .6; } }
+  @keyframes gold-drift {
+    from { filter: hue-rotate(-7deg); }
+    to { filter: hue-rotate(8deg); }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .home-page .hero .planet { animation: gold-drift 12s ease-in-out infinite alternate; }
+  }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     .planet::before { animation: none; }

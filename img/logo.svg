@@ -1,1 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" fill="#fff"/><path transform="scale(0.512)" d="M280 750V470A220 220 0 0 1 720 470V750H588V630H412V750ZM412 560V470A88 88 0 0 1 588 470V560Z" fill="#c59a3e" fill-rule="evenodd"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-label="ARC">
+  <style>
+    svg { color-scheme: light dark; }
+    .paper { fill: #fff; }
+    .mark { stroke: #000; }
+    @media (prefers-color-scheme: dark) {
+      .paper { fill: #000; }
+      .mark { stroke: #fff; }
+    }
+  </style>
+  <rect class="paper" width="1000" height="1000"/>
+  <g class="mark" fill="none">
+    <path d="M198 657 A302 302 0 0 1 802 657" stroke-width="56"/>
+    <path d="M278 657 A222 222 0 0 1 575.9 448.4 M642.7 486.9 A222 222 0 0 1 722 657" stroke-width="40"/>
+    <path d="M352 657 A148 148 0 0 1 432.8 525.1 M512.9 509.6 A148 148 0 0 1 648 657" stroke-width="36"/>
+  </g>
+</svg>

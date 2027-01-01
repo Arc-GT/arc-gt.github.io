@@ -5,7 +5,7 @@
     --font: "Newsreader", "Iowan Old Style", Georgia, serif;
   }
   @media (prefers-color-scheme: dark) {
-    :root { --bg: #060607; --ink: #f2f1ed; --muted: #a9a8a2; --rule: #1d1d1f; --arc: #c9c9c9; }
+    :root { --bg: #070707; --ink: #f2f2f2; --muted: #a8a8a8; --rule: #1e1e1e; --arc: #c9c9c9; }
   }
   * { box-sizing: border-box; margin: 0; }
   html { scroll-behavior: smooth; }

@@ -48,12 +48,9 @@
     background: conic-gradient(from calc(-1 * var(--w)), transparent, var(--flow) var(--w), transparent calc(2 * var(--w)));
     -webkit-mask-image: radial-gradient(closest-side, transparent 97.4%, #000 99.2%, transparent 100%); mask-image: radial-gradient(closest-side, transparent 97.4%, #000 99.2%, transparent 100%); }
   @keyframes breathe { 50% { opacity: .6; } }
-  @keyframes gold-drift {
-    from { filter: hue-rotate(-7deg); }
-    to { filter: hue-rotate(8deg); }
-  }
-  @media (prefers-reduced-motion: no-preference) {
-    .home-page .hero .planet { animation: gold-drift 12s ease-in-out infinite alternate; }
+  @keyframes rim-sweep {
+    from { transform: rotate(calc(var(--lo) * 1deg)); }
+    to { transform: rotate(calc(var(--hi) * 1deg)); }
   }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
@@ -120,11 +117,15 @@
       transform: translate(calc(6vw * var(--exit-progress, 0)), var(--y, 0px));
     }
     .home-page .planet::before { animation: none; }
+    @media (prefers-reduced-motion: no-preference) {
+      .home-page .planet::after { animation: rim-sweep 12s ease-in-out infinite alternate; }
+    }
     .home-page #research { padding-top: 32px; scroll-margin-top: 64px; }
   }
 
   @media (max-width: 480px) and (orientation: portrait) {
-    .home-page .hero { min-height: 100svh; padding-bottom: 35svh; }
+    /* Leave room between the bright rim and the headline on short phones. */
+    .home-page .hero { min-height: 100svh; padding-bottom: clamp(0px, calc(100svh - 98vw), 44svh); }
     .home-page .planet { top: max(30vw, 16svh); }
   }
 

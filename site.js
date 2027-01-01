@@ -38,7 +38,6 @@ if (planet) {
       const portion = Math.min(1, y / (heroHeight * .6));
       const sweep = portion * portion * (3 - 2 * portion);
       planet.style.setProperty("--exit-progress", sweep.toFixed(4));
-      planet.style.setProperty("--a", (hi - (hi - lo) * (1 - sweep) / 2).toFixed(2) + "deg");
       planet.style.setProperty("--y", (y * .2).toFixed(1) + "px");
       return;
     }

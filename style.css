@@ -124,7 +124,7 @@
   }
 
   @media (max-width: 480px) and (orientation: portrait) {
-    .home-page .hero { min-height: 100svh; padding-bottom: 20svh; }
+    .home-page .hero { min-height: 100svh; padding-bottom: 35svh; }
     .home-page .planet { top: max(30vw, 16svh); }
   }
 

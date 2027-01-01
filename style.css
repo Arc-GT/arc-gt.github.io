@@ -38,7 +38,7 @@
   /* Hero: a full arch of light (the logo, large), the top half of a circle centred on the hero's bottom edge */
   .hero { position: relative; isolation: isolate; overflow: hidden; background: var(--bg); margin-top: -64px; height: calc(44vw + 150px); min-height: 520px; display: flex; align-items: flex-end; padding-bottom: 9vw; text-align: center; }
   .hero::after { content: ""; position: absolute; z-index: -1; inset: auto 0 0; height: 24%; pointer-events: none; background: linear-gradient(transparent, var(--bg)); }
-  .hero h1 { margin: 0 auto; max-width: none; font-size: clamp(2rem, 5.6vw, 5rem); }
+  .hero h1 { margin: 0 auto; max-width: none; font-size: clamp(2rem, 4.6vw, 4.2rem); }
   .planet { position: absolute; z-index: -2; width: 88vw; aspect-ratio: 1; left: 6vw; top: calc(100% - 44vw); border-radius: 50%;
     --lo: -65; --hi: 65; --w: 40deg; transform: translateY(var(--y, 0px)); will-change: transform;
     background: radial-gradient(circle closest-side, var(--bg) 80%, color-mix(in srgb, var(--glow) 8%, var(--bg)) 89%, color-mix(in srgb, var(--glow) 38%, var(--bg)) 97.4%, color-mix(in srgb, var(--rim) 80%, var(--glow)) 99.6%, var(--rim) 100%);
@@ -50,7 +50,7 @@
     background: conic-gradient(from calc(-1 * var(--w)), transparent, var(--flow) var(--w), transparent calc(2 * var(--w)));
     -webkit-mask-image: radial-gradient(closest-side, transparent 97.4%, #000 99.2%, transparent 100%); mask-image: radial-gradient(closest-side, transparent 97.4%, #000 99.2%, transparent 100%); }
   @keyframes breathe { 50% { opacity: .6; } }
-  .acro b { font-weight: inherit; color: color-mix(in srgb, var(--glow) 62%, var(--ink)); }
+  .hero br.sm { display: none; }
   @media (prefers-reduced-motion: reduce) { .planet::before { animation: none; } }
 
   .help, .projs, .join { position: relative; isolation: isolate; }
@@ -96,6 +96,7 @@
     nav a.home { display: none; }
     .hero { height: 150vw; min-height: 0; padding-bottom: 14vw; text-align: left; }
     .hero h1 { margin: 0; font-size: 9.6vw; }
+    .hero br.sm { display: inline; }
     .planet { width: 240vw; left: -25vw; top: calc(100% - 120vw); --lo: -50; --hi: -6; --w: 20deg; }
     .help { padding: 56px 0 56px; }
     .page { padding: 64px 0 64px; }

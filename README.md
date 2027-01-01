@@ -1,6 +1,6 @@
 # Arc @ GT
 
-Website for Arc, a student-run AI research collective at Georgia Tech. Plain HTML and CSS, no build step. Served by GitHub Pages from `main`.
+Website for Arc, Georgia Tech's student-run foundation model research group. Plain HTML and CSS, no build step. Served by GitHub Pages from `main`.
 
 ## Edit
 

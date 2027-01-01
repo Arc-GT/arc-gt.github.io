@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-label="ARC">
+  <style>
+    svg { color-scheme: light dark; }
+    .paper { fill: #fff; }
+    @media (prefers-color-scheme: dark) {
+      .paper { fill: #000; }
+    }
+  </style>
+  <rect class="paper" width="1000" height="1000"/>
+  <g stroke="#a77b34" fill="none">
+    <path d="M198 657 A302 302 0 0 1 802 657" stroke-width="56"/>
+    <path d="M278 657 A222 222 0 0 1 575.9 448.4 M642.7 486.9 A222 222 0 0 1 722 657" stroke-width="40"/>
+    <path d="M352 657 A148 148 0 0 1 432.8 525.1 M512.9 509.6 A148 148 0 0 1 648 657" stroke-width="36"/>
+  </g>
+</svg>
